@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Contest Reminders",
+  "version": "1.0.0",
+  "description": "Automatically adds programming contests to your Google Calendar",
+  "permissions": ["storage", "identity", "identity.email"],
+  "host_permissions": ["https://www.googleapis.com/*", "https://codeforces.com/*", "https://leetcode.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Contest Reminders"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "cross_origin_embedder_policy": {
+    "cross_origin_embedder_policy_value": "require-corp"
+  }
+}
